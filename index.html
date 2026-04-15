@@ -88,9 +88,10 @@ nav .logo { font-size: 1.3rem; }
   border-radius: var(--radius);
   font-size: .82rem; font-weight: 700;
   text-decoration: none;
-  transition: background .15s, transform .15s;
+  transition: background .15s, transform .15s, box-shadow .15s;
+  box-shadow: 0 2px 12px rgba(255,165,0,.2);
 }
-.nav-btn:hover { background: var(--orange2); transform: translateY(-1px); }
+.nav-btn:hover { background: var(--orange2); transform: translateY(-1px); box-shadow: 0 4px 20px rgba(255,165,0,.35); }
 
 /* ─────────────────────────────────────────
    HERO
@@ -100,9 +101,11 @@ nav .logo { font-size: 1.3rem; }
   display: flex; align-items: center;
   padding: 120px 24px 80px;
   background:
-    radial-gradient(ellipse 55% 45% at 80% 15%, rgba(123,47,255,.07) 0%, transparent 60%),
-    radial-gradient(ellipse 50% 40% at 15% 85%, rgba(255,165,0,.05) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 75% 10%, rgba(123,47,255,.1) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 45% at 20% 80%, rgba(255,165,0,.08) 0%, transparent 55%),
+    radial-gradient(circle at 50% 50%, rgba(255,165,0,.03) 0%, transparent 70%),
     var(--black);
+  overflow: hidden;
 }
 .hero-inner { max-width: 860px; margin: 0 auto; text-align: center; }
 
@@ -111,11 +114,12 @@ nav .logo { font-size: 1.3rem; }
   background: var(--orange-dim);
   border: 1px solid rgba(255,165,0,.22);
   border-radius: 100px;
-  padding: 6px 16px;
+  padding: 8px 20px;
   font-size: .72rem; font-weight: 600;
   color: var(--orange);
   text-transform: uppercase; letter-spacing: 1.5px;
-  margin-bottom: 30px;
+  margin-bottom: 34px;
+  box-shadow: 0 0 30px rgba(255,165,0,.08);
 }
 .badge-dot {
   width: 6px; height: 6px;
@@ -174,6 +178,7 @@ h1 .hl { color: var(--orange); }
   border: 1px solid var(--border);
   border-radius: 12px; overflow: hidden;
   max-width: 680px; margin: 0 auto;
+  box-shadow: 0 8px 40px rgba(0,0,0,.4), 0 0 80px rgba(255,165,0,.04);
 }
 .stat { background: var(--card); padding: 22px 14px; text-align: center; }
 .stat-n {
@@ -244,7 +249,9 @@ h1 .hl { color: var(--orange); }
 ───────────────────────────────────────── */
 #solucion {
   padding: 96px 24px;
-  background: var(--dark);
+  background:
+    radial-gradient(ellipse 40% 30% at 50% 80%, rgba(123,47,255,.05) 0%, transparent 70%),
+    var(--dark);
   border-top: 1px solid var(--border);
   text-align: center;
 }
@@ -306,8 +313,9 @@ h1 .hl { color: var(--orange); }
   border-radius: 14px; overflow: hidden;
   text-align: left; transition: transform .25s, border-color .25s;
 }
-.pc:hover { transform: translateY(-4px); }
-.pc.feat  { border-color: var(--purple); }
+.pc:hover { transform: translateY(-4px); border-color: rgba(255,165,0,.3); }
+.pc.feat  { border-color: var(--purple); box-shadow: 0 0 50px rgba(123,47,255,.1), 0 0 100px rgba(123,47,255,.05); }
+.pc.feat:hover { border-color: var(--purple2); box-shadow: 0 0 60px rgba(123,47,255,.15), 0 0 120px rgba(123,47,255,.08); transform: translateY(-6px); }
 
 .pc-head { padding: 26px; }
 .pc-tag {
@@ -322,16 +330,20 @@ h1 .hl { color: var(--orange); }
 .pc-name { color: var(--white); font-size: 1.2rem; font-weight: 700; margin-bottom: 7px; }
 .pc-desc { color: var(--muted); font-size: .83rem; line-height: 1.55; }
 
-.pc-price {
-  padding: 20px 26px;
+.pc-highlight {
+  padding: 16px 26px;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; gap: 12px;
+  background: rgba(255,165,0,.04);
 }
-.price-row    { display: flex; align-items: flex-end; gap: 8px; margin-bottom: 3px; }
-.price-old    { font-size: .84rem; color: var(--muted); text-decoration: line-through; }
-.price-big    { font-size: 2.4rem; font-weight: 800; color: var(--orange); line-height: 1; letter-spacing: -.04em; }
-.price-per    { font-size: .79rem; color: var(--muted); }
-.price-code   { font-size: .73rem; color: var(--orange); margin-top: 6px; }
+.pc-highlight.pro-hl {
+  background: linear-gradient(135deg, rgba(123,47,255,.08), rgba(255,165,0,.06));
+  border-top-color: rgba(123,47,255,.2);
+  border-bottom-color: rgba(123,47,255,.2);
+}
+.ph-icon { font-size: 1.3rem; flex-shrink: 0; }
+.ph-text { font-size: .85rem; font-weight: 600; color: var(--orange); letter-spacing: .02em; }
 
 .pc-list { padding: 26px; }
 .pc-list ul { list-style: none; }
@@ -355,8 +367,8 @@ h1 .hl { color: var(--orange); }
 }
 .pc-btn.out          { border: 1px solid var(--border); color: var(--text); }
 .pc-btn.out:hover    { border-color: var(--orange); color: var(--orange); }
-.pc-btn.fill         { background: var(--purple); color: var(--white); }
-.pc-btn.fill:hover   { background: var(--purple2); }
+.pc-btn.fill         { background: var(--purple); color: var(--white); box-shadow: 0 4px 20px rgba(123,47,255,.25); }
+.pc-btn.fill:hover   { background: var(--purple2); box-shadow: 0 6px 30px rgba(123,47,255,.4); transform: translateY(-2px); }
 
 /* ─────────────────────────────────────────
    GARANTÍA
@@ -373,6 +385,7 @@ h1 .hl { color: var(--orange); }
   border: 1px solid rgba(123,47,255,.32);
   border-radius: 14px; padding: 38px 36px; margin-top: 36px;
   position: relative;
+  box-shadow: 0 0 60px rgba(123,47,255,.08), 0 20px 60px rgba(0,0,0,.3);
 }
 .ctag {
   position: absolute; top: -11px; left: 50%; transform: translateX(-50%);
@@ -397,29 +410,36 @@ h1 .hl { color: var(--orange); }
 .gs-l { font-size: .71rem; color: var(--muted); line-height: 1.4; margin-top: 4px; }
 
 /* ─────────────────────────────────────────
-   ROI
+   GLOW EFFECTS & ENHANCED VISUALS
 ───────────────────────────────────────── */
-#roi {
-  padding: 96px 24px;
-  background: var(--black);
-  border-top: 1px solid var(--border);
-  text-align: center;
+.glow-orange {
+  box-shadow: 0 0 60px rgba(255,165,0,.12), 0 0 120px rgba(255,165,0,.05);
 }
-.roi-tbl {
-  max-width: 660px; margin: 44px auto 0;
-  border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+.glow-purple {
+  box-shadow: 0 0 60px rgba(123,47,255,.12), 0 0 120px rgba(123,47,255,.05);
 }
-.rr {
-  display: grid; grid-template-columns: 1fr 1fr;
-  border-bottom: 1px solid var(--border);
+
+/* Gradient text for headings */
+.gradient-text {
+  background: linear-gradient(135deg, var(--orange), var(--purple2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
-.rr:last-child { border-bottom: none; background: rgba(255,165,0,.04); }
-.rr.hd { background: rgba(123,47,255,.07); }
-.rc    { padding: 15px 24px; font-size: .86rem; color: var(--muted); }
-.rc.hd { font-size: .71rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--purple); }
-.rc strong { color: var(--white); }
-.rc.hl     { color: var(--orange); font-weight: 800; font-size: 1.05rem; }
-.rc:first-child { border-right: 1px solid var(--border); }
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Pulse glow for CTA */
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 4px 20px rgba(255,165,0,.2); }
+  50% { box-shadow: 0 8px 40px rgba(255,165,0,.4); }
+}
+.btn-orange { animation: pulseGlow 3s ease-in-out infinite; }
+.btn-orange:hover { animation: none; }
 
 /* ─────────────────────────────────────────
    PRUEBA SOCIAL
@@ -436,8 +456,8 @@ h1 .hl { color: var(--orange); }
   border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
   max-width: 800px; margin: 44px auto 0;
 }
-.mb { background: var(--card); padding: 28px 16px; text-align: center; transition: background .2s; }
-.mb:hover { background: var(--card2); }
+.mb { background: var(--card); padding: 28px 16px; text-align: center; transition: background .2s, transform .2s; }
+.mb:hover { background: var(--card2); transform: scale(1.02); }
 .mn { font-size: clamp(1.65rem, 4vw, 2.4rem); font-weight: 800; color: var(--orange); line-height: 1; letter-spacing: -.04em; }
 .ml { font-size: .72rem; color: var(--muted); margin-top: 7px; line-height: 1.4; }
 
@@ -467,9 +487,10 @@ h1 .hl { color: var(--orange); }
    FINAL CTA
 ───────────────────────────────────────── */
 #final {
-  padding: 96px 24px 80px;
+  padding: 110px 24px 90px;
   background:
-    radial-gradient(ellipse 70% 60% at 50% 100%, rgba(123,47,255,.07) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 60% at 50% 100%, rgba(123,47,255,.1) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 40% at 50% 0%, rgba(255,165,0,.05) 0%, transparent 60%),
     var(--black);
   border-top: 1px solid var(--border);
   text-align: center;
@@ -545,10 +566,6 @@ footer {
   .prog-grid { grid-template-columns: 1fr; }
 
   .gstats { grid-template-columns: 1fr; }
-
-  .rr { grid-template-columns: 1fr; }
-  .rc:first-child { border-right: none; border-bottom: 1px solid var(--border); }
-  .rr.hd .rc:last-child { display: none; }
 
   .metrics { grid-template-columns: 1fr 1fr; }
 
@@ -723,13 +740,9 @@ footer {
           <div class="pc-name">Programa Comunidad</div>
           <div class="pc-desc">Para quien quiere aprender el sistema y operar con él de forma independiente.</div>
         </div>
-        <div class="pc-price">
-          <div class="price-row">
-            <span class="price-old">€1,500</span>
-            <span class="price-big">€600</span>
-          </div>
-          <div class="price-per">pago único + €100/mes</div>
-          <div class="price-code">⚡ Código FLIPUP600 — Válido solo 48h · Ahorro de €900</div>
+        <div class="pc-highlight">
+          <span class="ph-icon">🎓</span>
+          <span class="ph-text">Aprende · Implementa · Crece a tu ritmo</span>
         </div>
         <div class="pc-list">
           <ul>
@@ -742,24 +755,20 @@ footer {
           </ul>
         </div>
         <div class="pc-cta">
-          <!-- ENLACE DE PAGO COMUNIDAD: reemplaza # por tu URL de pago -->
-          <a href="#PAGO_COMUNIDAD" class="pc-btn out" target="_blank">Unirme al Programa Comunidad →</a>
+          <a href="#final" class="pc-btn out">Solicitar información →</a>
         </div>
       </div>
 
       <!-- Pro -->
       <div class="pc feat rv d2">
         <div class="pc-head" style="background:linear-gradient(135deg,rgba(123,47,255,.08),transparent)">
-          <div class="pc-tag pro">🚀 Programa Pro</div>
+          <div class="pc-tag pro">🚀 Más popular</div>
           <div class="pc-name" style="color:var(--orange)">Programa Pro</div>
           <div class="pc-desc">Para agencias que ya operan y necesitan escalar con resultados garantizados.</div>
         </div>
-        <div class="pc-price">
-          <div class="price-row">
-            <span class="price-big" style="font-size:2.65rem">€1,200</span>
-          </div>
-          <div class="price-per">/mes · acceso por diagnóstico previo</div>
-          <div class="price-code" style="color:var(--muted)">ROI estimado: 10 a 1 en escenario conservador</div>
+        <div class="pc-highlight pro-hl">
+          <span class="ph-icon">⚡</span>
+          <span class="ph-text">Garantía firmada · Resultados desde el mes 1</span>
         </div>
         <div class="pc-list">
           <ul>
@@ -772,8 +781,7 @@ footer {
           </ul>
         </div>
         <div class="pc-cta">
-          <!-- ENLACE DE PAGO PRO: reemplaza # por tu URL de pago -->
-          <a href="#PAGO_PRO" class="pc-btn fill" target="_blank">Solicitar diagnóstico gratuito →</a>
+          <a href="#final" class="pc-btn fill">Reservar diagnóstico gratuito →</a>
         </div>
       </div>
 
@@ -795,44 +803,12 @@ footer {
       <div class="gstats">
         <div class="gs"><span class="gs-n">60</span><span class="gs-l">leads cualificados<br>mínimo por mes</span></div>
         <div class="gs"><span class="gs-n">3</span><span class="gs-l">propiedades captadas<br>garantizadas mes 1</span></div>
-        <div class="gs"><span class="gs-n">0€</span><span class="gs-l">mes 2 si no<br>cumplimos la garantía</span></div>
+        <div class="gs"><span class="gs-n">Gratis</span><span class="gs-l">mes 2 si no<br>cumplimos la garantía</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ─── ROI ─── -->
-<section id="roi">
-  <div class="container">
-    <div class="sh rv">
-      <div class="lbl">El número que importa</div>
-      <h2>Haz el cálculo<br>antes del precio.</h2>
-      <p>Escenario conservador. Los números hablan solos.</p>
-    </div>
-    <div class="roi-tbl rv d1">
-      <div class="rr hd">
-        <div class="rc hd">Concepto</div>
-        <div class="rc hd">Número</div>
-      </div>
-      <div class="rr">
-        <div class="rc">Comisión media por propiedad (4%)</div>
-        <div class="rc"><strong>$80,000 MXN</strong></div>
-      </div>
-      <div class="rr">
-        <div class="rc">3 propiedades captadas al mes</div>
-        <div class="rc"><strong>$240,000 MXN adicionales</strong></div>
-      </div>
-      <div class="rr">
-        <div class="rc">Inversión en FlipUp Pro</div>
-        <div class="rc"><strong>~$24,000 MXN/mes</strong></div>
-      </div>
-      <div class="rr">
-        <div class="rc" style="color:var(--white);font-weight:700">ROI mes 1 · Escenario conservador</div>
-        <div class="rc hl">10 a 1</div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ─── PRUEBA SOCIAL ─── -->
 <section id="prueba">
@@ -845,7 +821,7 @@ footer {
       <div class="mb rv d1"><div class="mn">+385</div><div class="ml">Leads generados en 4 semanas<br>1 cliente · Monterrey</div></div>
       <div class="mb rv d2"><div class="mn">60+</div><div class="ml">Leads cualificados<br>garantizados al mes</div></div>
       <div class="mb rv d3"><div class="mn">7</div><div class="ml">Clientes activos<br>con el sistema hoy</div></div>
-      <div class="mb rv d1"><div class="mn">$4,700</div><div class="ml">USD/mes MRR generado<br>para clientes · Q1 2025</div></div>
+      <div class="mb rv d1"><div class="mn">&lt;24h</div><div class="ml">Tiempo promedio para<br>captar la primera propiedad</div></div>
     </div>
   </div>
 </section>
@@ -905,7 +881,7 @@ footer {
     <span class="flip">Flip</span><span class="upwrd">Up</span>
   </span>
   <p>Sistema de captación automatizado para inmobiliarias · México</p>
-  <p style="margin-top:6px">© 2025 FlipUp · Todos los derechos reservados</p>
+  <p style="margin-top:6px">© 2026 FlipUp · Todos los derechos reservados</p>
 </footer>
 
 <!-- ─── WHATSAPP FLOAT ─── -->
