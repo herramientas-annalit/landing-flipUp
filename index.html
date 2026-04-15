@@ -6,6 +6,22 @@
 <title>FlipUp — Capta 3 Propiedades Este Mes con un Sistema Automatizado</title>
 <meta name="description" content="Sistema de captación automatizado para inmobiliarias en México. Propietarios que llegan a ti. Sin llamadas en frío. Garantía firmada en contrato.">
 
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="FlipUp — Capta 3 Propiedades Este Mes con un Sistema Automatizado">
+<meta property="og:description" content="El sistema automatizado que invierte la dinámica: el propietario llega a ti. Sin llamadas en frío. Garantía firmada en contrato.">
+<meta property="og:site_name" content="FlipUp">
+<!-- <meta property="og:image" content="https://tu-dominio.com/og-image.jpg"> -->
+<!-- <meta property="og:url" content="https://tu-dominio.com"> -->
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FlipUp — Capta 3 Propiedades Este Mes con un Sistema Automatizado">
+<meta name="twitter:description" content="Sistema de captación automatizado para inmobiliarias en México. Garantía firmada en contrato.">
+
+<!-- Favicon (inline SVG) -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -481,6 +497,12 @@ h1 .hl { color: var(--orange); }
 .fi summary::-webkit-details-marker { display: none; }
 .fi summary::after { content: '+'; font-size: 1.3rem; color: var(--orange); flex-shrink: 0; font-weight: 300; transition: transform .25s; }
 .fi[open] summary::after { transform: rotate(45deg); }
+.fi .faq-body {
+  display: grid; grid-template-rows: 0fr;
+  transition: grid-template-rows .3s ease;
+}
+.fi[open] .faq-body { grid-template-rows: 1fr; }
+.fi .faq-body > div { overflow: hidden; }
 .fi p { color: var(--muted); font-size: .86rem; line-height: 1.7; padding-bottom: 20px; padding-right: 22px; }
 
 /* ─────────────────────────────────────────
@@ -835,27 +857,39 @@ footer {
     </div>
     <details class="fi rv">
       <summary>¿Necesito experiencia previa en publicidad digital?</summary>
-      <p>No. En el Programa Pro nos encargamos de crear, gestionar y optimizar todas las campañas de Meta Ads por ti. Tú solo recibes los leads y los contactas. En el Programa Comunidad te enseñamos paso a paso cómo hacerlo tú mismo.</p>
+      <div class="faq-body"><div>
+        <p>No. En el Programa Pro nos encargamos de crear, gestionar y optimizar todas las campañas de Meta Ads por ti. Tú solo recibes los leads y los contactas. En el Programa Comunidad te enseñamos paso a paso cómo hacerlo tú mismo.</p>
+      </div></div>
     </details>
     <details class="fi rv">
       <summary>¿Cuándo empiezo a ver resultados?</summary>
-      <p>Los primeros leads suelen llegar en los primeros 7 días de campaña activa. En el Programa Pro garantizamos un mínimo de 60 leads cualificados y 3 propiedades captadas en el primer mes, o el segundo mes es completamente gratis.</p>
+      <div class="faq-body"><div>
+        <p>Los primeros leads suelen llegar en los primeros 7 días de campaña activa. En el Programa Pro garantizamos un mínimo de 60 leads cualificados y 3 propiedades captadas en el primer mes, o el segundo mes es completamente gratis.</p>
+      </div></div>
     </details>
     <details class="fi rv">
       <summary>¿Funciona en cualquier ciudad de México?</summary>
-      <p>Sí. El sistema está validado en CDMX, Monterrey, Guadalajara y Mérida, pero la metodología aplica a cualquier mercado inmobiliario activo en México.</p>
+      <div class="faq-body"><div>
+        <p>Sí. El sistema está validado en CDMX, Monterrey, Guadalajara y Mérida, pero la metodología aplica a cualquier mercado inmobiliario activo en México.</p>
+      </div></div>
     </details>
     <details class="fi rv">
       <summary>¿Qué pasa si no cumplen la garantía?</summary>
-      <p>Si no entregamos los 60 leads y las 3 propiedades captadas el primer mes — siempre que hayas contactado cada lead en menos de 24 horas — el segundo mes es completamente gratuito. Está firmado en contrato. Ninguna agencia de marketing en México hace esto.</p>
+      <div class="faq-body"><div>
+        <p>Si no entregamos los 60 leads y las 3 propiedades captadas el primer mes — siempre que hayas contactado cada lead en menos de 24 horas — el segundo mes es completamente gratuito. Está firmado en contrato. Ninguna agencia de marketing en México hace esto.</p>
+      </div></div>
     </details>
     <details class="fi rv">
       <summary>¿Por qué hay plazas limitadas de implementación?</summary>
-      <p>Cada cliente recibe una implementación personalizada: configuramos las campañas, el CRM y los flujos de automatización específicamente para su negocio y su zona. Para hacerlo bien y garantizar los resultados comprometidos, limitamos las incorporaciones por mes. Si el tuyo está completo, te planificamos para el siguiente mes.</p>
+      <div class="faq-body"><div>
+        <p>Cada cliente recibe una implementación personalizada: configuramos las campañas, el CRM y los flujos de automatización específicamente para su negocio y su zona. Para hacerlo bien y garantizar los resultados comprometidos, limitamos las incorporaciones por mes. Si el tuyo está completo, te planificamos para el siguiente mes.</p>
+      </div></div>
     </details>
     <details class="fi rv">
       <summary>¿Qué es la sesión de diagnóstico gratuita?</summary>
-      <p>Es una llamada de 30 minutos donde analizamos tu negocio, tu zona y tu competencia. Te decimos exactamente qué necesitas para captar más propiedades este mes. No es una llamada de ventas — es una consultoría real, sin compromiso ni presión.</p>
+      <div class="faq-body"><div>
+        <p>Es una llamada de 30 minutos donde analizamos tu negocio, tu zona y tu competencia. Te decimos exactamente qué necesitas para captar más propiedades este mes. No es una llamada de ventas — es una consultoría real, sin compromiso ni presión.</p>
+      </div></div>
     </details>
   </div>
 </section>
@@ -867,8 +901,8 @@ footer {
     <div class="lbl" style="margin-bottom:10px">Empieza hoy</div>
     <h2>30 minutos que pueden<br>cambiar tu mes.</h2>
     <p>Analizamos tu zona, tu competencia y tu situación actual. Sin compromiso. Si el Programa Pro es para ti, te hacemos la propuesta. Si no, te decimos qué mejorar.</p>
-    <!-- ENLACE DIAGNÓSTICO: reemplaza # por tu URL de reserva -->
-    <a href="#RESERVA_DIAGNOSTICO" class="btn-orange" style="font-size:1rem;padding:16px 40px" target="_blank">
+    <!-- TODO: Reemplaza #RESERVA_DIAGNOSTICO con tu URL real de Calendly/reserva (ej: https://calendly.com/tu-usuario/diagnostico) -->
+    <a href="#RESERVA_DIAGNOSTICO" class="btn-orange" style="font-size:1rem;padding:16px 40px" target="_blank" rel="noopener noreferrer">
       Reservar diagnóstico gratuito →
     </a>
     <p class="cta-note">Plazas de implementación limitadas este mes · flipup.io/sesion</p>
@@ -885,7 +919,8 @@ footer {
 </footer>
 
 <!-- ─── WHATSAPP FLOAT ─── -->
-<a href="https://wa.me/1234567890?text=Hola%2C%20me%20interesa%20FlipUp" class="waf" target="_blank" title="Contactar por WhatsApp">
+<!-- TODO: Reemplaza 1234567890 con tu número real de WhatsApp (con código de país, ej: 5215512345678) -->
+<a href="https://wa.me/1234567890?text=Hola%2C%20me%20interesa%20FlipUp" class="waf" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" title="Contactar por WhatsApp">
   <svg viewBox="0 0 24 24" width="25" height="25" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
 
@@ -903,6 +938,39 @@ footer {
     document.querySelector('nav').style.borderBottomColor =
       scrollY > 40 ? 'rgba(123,47,255,.28)' : 'var(--border)';
   });
+
+  // Counter animation for stats
+  function animateCounter(el) {
+    const text = el.textContent.trim();
+    const match = text.match(/^([<>+]?)(\d+)(.*)$/);
+    if (!match) return;
+    const prefix = match[1];
+    const target = parseInt(match[2], 10);
+    const suffix = match[3];
+    const duration = 1800;
+    const start = performance.now();
+    el.textContent = prefix + '0' + suffix;
+    function step(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.round(target * eased);
+      el.textContent = prefix + current + suffix;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  const counterObs = new IntersectionObserver(
+    (entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.querySelectorAll('.stat-n, .mn, .gs-n').forEach(animateCounter);
+          counterObs.unobserve(e.target);
+        }
+      });
+    },
+    { threshold: 0.3 }
+  );
+  document.querySelectorAll('.stats-bar, .metrics, .gstats').forEach(el => counterObs.observe(el));
 </script>
 </body>
 </html>
